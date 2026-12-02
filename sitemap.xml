@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+
+  <url>
+       <loc>https://mamimumemo19930405-prog.github.io/cafe1127/</loc>
+       <lastmod>2026-12-01T02:44:42+00:00</lastmod>
+       <priority>1.0000</priority>
+  </url>
+  <url>
+       <loc>https://mamimumemo19930405-prog.github.io/cafe1127/index.html</loc>
+       <lastmod>2026-12-01T02:44:42+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+  <url>
+       <loc>https://mamimumemo19930405-prog.github.io/cafe1127/news.html</loc>
+       <lastmod>2026-12-01T02:44:42+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+  <url>
+       <loc>https://mamimumemo19930405-prog.github.io/cafe1127/menu.html</loc>
+       <lastmod>2026-12-01T02:44:42+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+  <url>
+       <loc>https://mamimumemo19930405-prog.github.io/cafe1127/contact.html</loc>
+       <lastmod>2026-12-01T02:44:42+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+</urlset>
